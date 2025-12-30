@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Maths Master - Algebra Fun!</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🎯 Maths Master</h1>
+            <p class="subtitle">Solve the mystery of the unknown!</p>
+        </header>
+
+        <div class="progress-bar">
+            <div class="progress-fill" id="progressFill"></div>
+            <div class="progress-text" id="progressText">Question 0 of 5</div>
+        </div>
+
+        <div id="startScreen" class="screen">
+            <div class="start-card">
+                <h2>Ready to become a Maths Master?</h2>
+                <p>Complete 5 algebra questions by solving them step by step!</p>
+                <button class="btn btn-primary" id="startBtn">Start Lesson</button>
+            </div>
+        </div>
+
+        <div id="gameScreen" class="screen hidden">
+            <div class="question-card">
+                <div class="question-header">
+                    <h3 id="questionNumber">Question 1</h3>
+                </div>
+                
+                <div class="equation-container">
+                    <div class="equation-row initial-equation" id="initialEquation">
+                        <!-- Initial equation will be displayed here -->
+                    </div>
+                    
+                    <div id="stepsContainer">
+                        <!-- Steps will be added dynamically -->
+                    </div>
+                </div>
+
+                <div class="feedback" id="feedback"></div>
+            </div>
+        </div>
+
+        <div id="completionScreen" class="screen hidden">
+            <div class="completion-card">
+                <div class="celebration">🎉</div>
+                <h2>Fantastic Work!</h2>
+                <p class="completion-message" id="completionMessage"></p>
+                <div class="stats" id="stats"></div>
+                <button class="btn btn-primary" id="restartBtn">Start New Lesson</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="questions.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
+
