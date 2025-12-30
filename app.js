@@ -106,7 +106,7 @@ function createStepElement(step, index) {
     const equationDiv = document.createElement('div');
     equationDiv.className = 'equation-row';
     
-    // Add help icon for first step
+    // Add help icon for first and second steps
     if (index === 0) {
         const helpIcon = document.createElement('span');
         helpIcon.className = 'help-icon';
@@ -115,6 +115,17 @@ function createStepElement(step, index) {
         const tooltip = document.createElement('span');
         tooltip.className = 'help-tooltip';
         tooltip.textContent = 'Simplify the left hand side of the equation!';
+        
+        helpIcon.appendChild(tooltip);
+        equationDiv.appendChild(helpIcon);
+    } else if (index === 1) {
+        const helpIcon = document.createElement('span');
+        helpIcon.className = 'help-icon';
+        helpIcon.innerHTML = '?';
+        
+        const tooltip = document.createElement('span');
+        tooltip.className = 'help-tooltip';
+        tooltip.textContent = 'Rearrange the right hand side to the left side';
         
         helpIcon.appendChild(tooltip);
         equationDiv.appendChild(helpIcon);
